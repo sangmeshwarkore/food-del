@@ -8,7 +8,7 @@ import KORE_CAFE_ADMIN_PANEL from './KORE_CAFE_ADMIN_PANEL.png'
 
 
 
-export const url = 'https://food-del-backend-pzzj.onrender.com'
+export const url = 'https://food-del-backend-vsjh.onrender.com'
 export const currency = '₹'
 
 export const assets ={
